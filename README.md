@@ -1,4 +1,4 @@
-# Project 03 — Responsive Product Pricing Cards (Boardcraft)
+# Responsive Product Pricing Cards (Boardcraft)
 
 A responsive, accessible SaaS pricing card section built with semantic HTML5, modern CSS Grid, and vanilla JavaScript.
 
